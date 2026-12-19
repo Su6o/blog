@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]>      <html class="no-js"> <![endif]-->
+<html lang="en">
+    
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>yet another blog on the net</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sakura.css/css/sakura-vader.css" type="text/css">
+        <link rel="stylesheet" href="/main/css/styles.css">
+        <script src="https://unpkg.com/lenis@1.3.27/dist/lenis.min.js"></script>
+        <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.27/dist/lenis.css">
+        <script src="https://unpkg.com/@popperjs/core@2"></script>
+        <script src="https://unpkg.com/tippy.js@6"></script>
+        <script src="https://unpkg.com/scrollreveal"></script>
+        <script type="text/javascript" src="https://res.cloudinary.com/veseylab/raw/upload/v1684982764/magicmouse-2.0.0.cdn.min.js"></script>
+        <link href="https://fonts.googleapis.com/css2?family=Elms+Sans:wght@900&family=Prompt&display=swap" rel="stylesheet">    
+        <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+        <script src="//instant.page/5.2.0" type="module" integrity="sha384-jnZyxPjiipYXnSU0ygqeac2q7CVYMbh84q0uHVRRxEtvFPiQYbXWUorga2aqZJ0z"></script>
+        <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll/bundled/locomotive-scroll.min.js"></script>
+    
+    </head>    
+    <body>
+    <ul style="margin: 0; list-style-type: none; padding: 0; display: flex;">
+        <li class="navbar"><a href="/index.html">home</a></li>
+        <li class="navbar"><a href="/main/html/blogs.html">blog</a></li>
+        <li class="navbar"><a href="/main/html/projects.html">projects</a></li>
+        <li class="navbar"><a href="/main/html/kudos.html">kudos</a></li> <!--for friends & credits-->
+        <li style="margin-left: auto;">yet another blog</li>
+     </ul>
+     <hr>
+
+     <h4 style="text-align: center;">an iPad, on linux?? as a server???</h4>
+     <p style="text-align: center; margin-top:-20px; margin-left: 190px;"> 12/18/2026 -> 12/19/2026</p>
+     <p class="badge"><span id="time"></span> minute read</p>
+
+     <article id="articled">
+        <p>
+            So I was on <a href="https://www.pigeonduck.com">Pigeonduck</a> watching videos, and I was just so in awe in how the UI was good and that It worked pretty well. I wanted that, I didn't want to use YouTube becuase of various reasons (mainly because of how laggy it can be at times)
+        </p>
+        Thing is, Pigeonduck can't be selfhosted, so that was a dead end. But the inspiration of self-hosting things that you can have full control over still was inside me. So what did I do... get linux on my iPad of course!
+        
+        <h6>how...?</h6>
+
+        <p>
+            with <a href="https://orchardlinux.org/omarchy-a/">omarchy-a</a>. Now I get why <a href="https://sgued.fr/blog/framework-omarchy/#why-omarchy-is-controversial">omarchy has so much hate</a> but:
+        </p>
+
+        <ul>
+    <li> <goodalt style="color: lightyellow;">There's no good alternative</goodalt></li>
+    <li>has a simple easy app to parition & download the OS</li>
+    <li>They got battery options (we'll get to this)</li>
+</ul>
+
+    <h5>the selfhosting journey (on an iPad)</h5>
+    <br>
+    <p>First, I had a big problem already before the installation has even happen. I'm on iOS 15.7 via a tethered downgrade by <a href=" https://sep.lol/">terdus merula</a>.
+        You might be confused why this is a problem, but a tethered setup requires a boot every single time you want to boot into your device. To boot into omarchy-a, you need to the following:
+    </p> 
+    <ol>
+        <li>boot into your device</li>
+        <li>hook up your apple device to your PC</li>
+        <li>allow trust</li>
+        <li>reboot</li>
+    </ol>
+
+    <p>but with my setup of a tethered iOS, i would have to add a extra step of hooking in my iPad to boot my device.
+         Well, now thinking about it, I could've probably made it work. But I chose another path instead. Which wasted me some time. </p>
+
+         <h6> blobs blobs blobs</h6>
+
+         <p>There's this thing called <a href="https://ios.cfw.guide/faq/#blob-questions">blobs</a> on iOS. In a nutshell, your allowed to save your current iOS version and can restore to it in anytime—if you have a supported tool, in my case, terdus merula. Luckily, I was smart enough to back up a blob of my previous iOS version i was on (iOS 16.1)</p>
+         <p>Thing is, it didn't work. To be brief, i didn't have something called a "cryptex". Which is needed on blobs over iOS 16. Apparently the tool that I used to save the blob i was on did NOT save the cryptex. I was sad, but I remember that i had later iOS version blobs on <a href="https://tsssaver.1conan.com">tss saver</a>. Though, i was unlucky as all the blobs that was automatically saved was iOS 16 and above, and those didn't have the cryptex in them either. So i took the option that was the easiest, and updated to the latest iOS that my iPad supported; iOS 17.7 </p>
+         
+         <h6>the actual installation</h6>
+         <p>Now, after all that unecessary time wasting over blobs, I finally got a untethered iOS device. Even though iOS 17.7 is pretty bloated compared to previous versions, It didn't really bother me at the time as i had 128 gigs of storage + i was going to run linux anyways. The installation process was actually quite easy. All i had to do was plug in my device, slide the parition slider to the max it can for linux, and wait... how long? maybe ~3-4 hours spanning across from 2 days. Why does releasing GB to partition take THAT long.</p>
+         <p>After the installation, all i had to do was reboot my iPad. And then i seen it, the omarchy logo. linux booted up!</p>
+
+         <h6>so lets start selfhosting.. right?</h6>
+         <p>Well. There's some problems. Because this is an iPad and not a computer, the architecture is in aarch64 (arm64) so some packages that I used to want to download are now not available. Like... <whyspotify style="color: lightyellow;">spotify???</whyspotify> <a href="https://read.wf.md/main/written/spotifyh8.html">now that's an extra reason why i hate spotify</a>!
+            Well, spotify is off the table, lets try docker. wait. no docker!? yes you heard me right. omarchy-a doesn't support docker <i>yet</i>. Though <a href="https://github.com/OrchardLinux/omarchy-a/issues/283">after a reply on a gh issue</a>, it was quickly fixed.</p>
+
+        <h6>get to the selfhosting part, please</h6>
+            <p>fine.</p>
+        <p>now before I got docker up and running, I atleast setted up adguard home. With some easy copy pasting from <a href="https://hagezi-mirror.dnsbunker.org/dlg.html?tier=pro&tool=adguard-home-1-2-gb-ram">Hagezi's Direct Link Generator</a>, I was able to get a good setup running on my wifi. It was nice blocking some telemetry from every device that connects to my wifi.   
+        </p>
+
+        <p>after setting up adguard home, I completely deleted it. what? why?? it was working fine? so why? cause we got docker, meaning we got pi-hole! I just wanted to try to run pi-hole as I heard really only good stuff about it. Though it won't change much if i switch from aguard home, I just done it for the fun of it.</p>
+        <p> So I setted up <a href="https://runtipi.io">runtipi</a> which was a big help in getting apps hosted. I didn't want to go through the whole loops of dowloading and managing each service I host seperate. </p>
+
+        <p>I also got ssh over wifi to my pc from my iPad working, and I setted up tailscale for ports. Well.. not me, but AI :(</p>
+
+        <h6>ai... why ai?</h6>
+        <p>I was too lazy to do most of these, though tailscale seems actually pretty simple to set up when I realized what AI was doing. Also AI helped in analyzing my battery.</p>
+        <p>Now the goal was to make this iPad run 24/7. Thing is, that means I would have to charge my battery to 100% and <battery style="color: lightyellow;">take the con of prolonged battery degradation.</battery> AI helped me find out that diverting all that power from the wall to the iPad is possible. So i <a href="https://github.com/OrchardLinux/orchard/issues/830">opened a PR asking the devs to do so</a>, and they did within a day or so.  </p>
+    
+        <p>I got 2 battery options available now. I can either:</p>    
+    
+    <ul>
+        <li>keep the charge at 100% 24/7</goodalt></li>
+        <li>keep the charge limited to as low as 10% 24/7</li>
+        <li>just not charge the battery at all</li>
+</ul>
+
+<p>So why charge a battery you're not even trying to use? good point, so I chose option 3: just not charge the battery at all.</p>
+    
+<h6>the end?</h6>
+<p>Pretty much my days are now checking on the iPad every so often and checking the stats on pi-hole. Sometimes i try to find new apps i can download. I think i might download a local youtube to mp4 type of service on my iPad, though I don't know. But It was really really fun going through and making an iPad a server.</p>
+
+</article>
+     
+    </body>
+</html>
+
+<script>
+options = {
+    "outerStyle": "circle",
+    "hoverEffect": "disable",
+    "hoverItemMove": false,
+    "defaultCursor": false,
+    "outerWidth": 1,
+    "outerHeight": 1
+    }
+magicMouse(options);
+
+function readingTime() {
+  const text = document.getElementById("articled").innerText;
+  const wpm = 225;
+  const words = text.trim().split(/\s+/).length;
+  const time = Math.ceil(words / wpm);
+  document.getElementById("time").innerText = time;
+}
+readingTime();
+
+new Lenis({ autoRaf: true, autoToggle: true, anchors: true, allowNestedScroll: true, naiveDimensions: true, stopInertiaOnNavigate: true, wheelMultiplier: 1.2, duration: 2})
+
+
+   tippy('goodalt', {
+        content(reference) {
+          return 'as of writing this blog on 12/18/2026' },
+          followCursor: true,
+          animation: 'fade',
+          arrow: false,
+          theme: 'blackinfo',
+
+      });
+
+   tippy('whyspotify', {
+        content(reference) {
+          return 'I was actually planning to install linux on my iPad to be a mini monitor specifically for spotify with spicetify.' },
+          followCursor: true,
+          animation: 'fade',
+          arrow: false,
+          theme: 'blackinfo',
+
+      });
+
+
+   tippy('battery', {
+        content(reference) {
+          return 'Holding a device at 100% battery can decrease the lifespan of a device\'s battery.' },
+          followCursor: true,
+          animation: 'fade',
+          arrow: false,
+          theme: 'blackinfo',
+
+      });
+
+      /* fully ai vibecode gh copilot here to stop ScrollReveal from initating at first page load */
+const scrollReveal = ScrollReveal({ reset: true });
+const revealTargets = 'p, li, ul, h4, h6, i, h5';
+const initialViewportTargets = new Set(
+    Array.from(document.querySelectorAll(revealTargets)).filter((element) => {
+        const bounds = element.getBoundingClientRect();
+        return bounds.top < window.innerHeight && bounds.bottom > 0;
+    })
+);
+scrollReveal.reveal(
+    Array.from(document.querySelectorAll(revealTargets)).filter(
+        (element) => !initialViewportTargets.has(element)
+    )
+);
+
+const revealInitialTargetsAfterExit = () => {
+    for (const element of initialViewportTargets) {
+        const bounds = element.getBoundingClientRect();
+        if (bounds.bottom <= 0 || bounds.top >= window.innerHeight) {
+            initialViewportTargets.delete(element);
+            scrollReveal.reveal(element);
+        }
+    }
+
+    if (initialViewportTargets.size === 0) {
+        window.removeEventListener('scroll', revealInitialTargetsAfterExit);
+    }
+};
+
+window.addEventListener('scroll', revealInitialTargetsAfterExit, { passive: true });
+
+</script>
